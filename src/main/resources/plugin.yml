@@ -1,0 +1,8 @@
+name: LKits
+version: '${version}'
+
+main: me.moscowj3rk.lkits.LKits
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ moscowj3rk ]
