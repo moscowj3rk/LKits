@@ -2,7 +2,7 @@ package me.moscowj3rk.lkits.logger.model;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
-public abstract class AbstractLogger<T extends JavaPlugin> implements ILogger<T> {
+public abstract class AbstractLogger<T> implements ILogger<T> {
 
     private final Class<?> parentClass;
 

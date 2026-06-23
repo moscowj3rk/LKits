@@ -5,7 +5,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public final class SLF4JLogger<T extends JavaPlugin> extends AbstractLogger<T> {
+public final class SLF4JLogger<T> extends AbstractLogger<T> {
 
     private final Logger logger;
 

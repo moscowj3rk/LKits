@@ -2,7 +2,7 @@ package me.moscowj3rk.lkits.logger.model;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
-public interface ILogger<T extends JavaPlugin> {
+public interface ILogger<T> {
 
     void info(Class<?> executorClass, String message);
 
